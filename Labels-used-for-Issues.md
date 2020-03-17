@@ -3,7 +3,7 @@
 - [Bugs](#bugs)
   - [Priority](#priority)
   - [Type of resolution](#type-of-resolution)
-  - [Bug category](#bug-category)
+  - [Type of error](#type-of-error)
   - [Documentation](#Documentation)
 - [General](#general)
   - [Modules](#modules)
@@ -63,7 +63,7 @@ The labels define how a bug was resolved when the issue was closed:
 - ![#cfd3d7](https://placehold.it/15/cfd3d7/000000?text=+) [Not Reproducible](https://github.com/ecureuill/SELIProject/labels/not%20reproducible)  The developer couldn’t reproduce the bug.
 - ![#ffffff](https://placehold.it/15/cfd3d7/000000?text=+) [Won’t Fix](https://github.com/ecureuill/SELIProject/labels/wontfix) A real bug, but Triage feels that the issue is not impactful enough to spend time on.
 
-## Bug category
+## Type of error
 
 - ![#fcbfd5](https://placehold.it/15/fcbfd5/000000?text=+) [a11y|**Accessibility fault**](https://github.com/ecureuill/SELIProject/labels/%5Ba11y%5D) Accessibility related functionality is broken
 - ![#fcbfd5](https://placehold.it/15/fcbfd5/000000?text=+) [API|**API Bug**](https://github.com/ecureuill/SELIProject/labels/%5Bapi%5D) API is broken or invalid response is coming.
