@@ -1,6 +1,19 @@
+- [Features](#features)
+  - [Features Workflow](#features-workflow)
+- [Bugs](#bugs)
+  - [Priority](#priority)
+  - [Type of resolution](#type-of-resolution)
+  - [Bug category](#bug-category)
+  - [Documentation](#Documentation)
+- [General](#general)
+  - [Modules](#modules)
+  - [Blocked](#blocked)
+***
+
+
 This repo leverages a large set of labels to help the core team understand the priority of issues as well the area in which the issues apply.  Some of the labels are intended to be singular (for example, each issue can only have one priority), while others can overlap (an issue might involve both the Compilers team as well as the IDE team, at least initially).  It’s important to understand how these labels are used by the team at Microsoft to understand not only the state of issues, but also to verify that the issue you’ve encountered (or the feature you’re about to write) isn’t already in the database.
 
-# Features
+# FEATURES
 
 The following labels are feature-specific:
 
@@ -24,7 +37,7 @@ The following labels are used to track features through their lifecycle
 
 A feature will initially end up on the **Backlog**, and may gradually make its way through **Planning**.  At some point, it may be **Ready** to implement.  The assigned developer will start **Working** on the change, and finally put it **In Review** when ready to submit a PR for review.  (Only one of these progress labels should be on the issue at any time.)
 
-# Bugs
+# BUGS
 
 The following labels are bug-specific:
 
@@ -78,7 +91,7 @@ Reports of the application. Also Page Layout issue on Various Screen Sizes can b
 
 The label applies to both new documentation and to documentation that requires changes.
 
-## General
+# GENERAL
 The following labels apply to both feature requests and bugs.
 
 ## Modules
@@ -87,12 +100,7 @@ Generally, only one **Modules** label should be used, with bugs or features bein
 
 - ![#d3b5fc](https://placehold.it/15/d3b5fc/000000?text=+) [authoring](https://github.com/ecureuill/SELIProject/labels/%7Bauthoring%7D)
 - ![#d3b5fc](https://placehold.it/15/d3b5fc/000000?text=+) [storytelling](https://github.com/ecureuill/SELIProject/labels/%7Bstorytelling%7D)
-- ![#d3b5fc](https://placehold.it/15/d3b5fc/000000?text=+) [fileUploader](https://github.com/ecureuill/SELIProject/labels/%7B%7D)
-
-In some cases, the team managers prefer to add an additional filter to further narrow down the area or its impact, in which case one of the following tags may be used in addition to the Area tag:
-
-
-![image](https://cloud.githubusercontent.com/assets/20570/11489910/895b85b6-9788-11e5-93a9-5be3d5c2794a.png)
+- ![#d3b5fc](https://placehold.it/15/d3b5fc/000000?text=+) [fileUploader](https://github.com/ecureuill/SELIProject/labels/%7BfileUploader%7D)
 
 ## Blocked
 
