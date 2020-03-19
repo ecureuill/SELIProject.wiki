@@ -62,5 +62,3 @@ NOTE: Order the list by _urgency level_
 
 ### NOT GOING TO DO
 Requests in this list have been rejected.
-
-
