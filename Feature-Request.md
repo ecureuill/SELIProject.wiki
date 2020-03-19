@@ -5,6 +5,8 @@
 1.1.3 [In Future](#IN_FUTURE)
 1.1.4 [Up Next](#UP_NEXT)
 1.1.5 [Not going to do](#NOT_GOING_TO_DO)
+
+2 [Communication](#communication)
 ***
 
 For a better control and organization every feature request - doesn't matter the source - should be centralized in the same place. 
@@ -36,8 +38,9 @@ A member team will move the card to **IN DISCUSSION** when he starts to work on 
 
 - It's a good idea keep the analyse on the commentaries
   - Log history.
-  - Open discussion to contributors and stakeholders
+  - Open discussion to colleagues, contributors and stakeholders
   - Use of reaction feature could help to feel how the community feel about the proposed feature
+  - Transparency for the requester 
 
 - Somethings to take in account for the decision (needs to update for the SELI context): 
   - Does it align with our mission?
@@ -48,11 +51,13 @@ A member team will move the card to **IN DISCUSSION** when he starts to work on 
 
 - At the end of the analyse process
   - Closes the feature request if it's not approved
-  - If it's approved, define the urgency level and updates the title to start with [A|B|C], them move to **IN FUTURE** or **UP NEXT** lists
-    - [A] Urgent and Important - DO NOW (Minimum Viable Product)
-    - [B] Important but not Urgent - PLAN 
-    - [C] Urgent but not Important - MAYBE THIRD PARTY?
-
+  - If it's approved, 
+    - Define the urgency level and updates the title to start with [A|B|C]
+      - [A] Urgent and Important - DO NOW (Minimum Viable Product)
+      - [B] Important but not Urgent - PLAN 
+      - [C] Urgent but not Important - MAYBE THIRD PARTY?
+    - Add a module label and a role label
+    - Move to **IN FUTURE** or **UP NEXT** lists
 
 ### IN FUTURE
 _B and C level probably goes here._
@@ -71,3 +76,6 @@ NOTE: Order the list by _urgency level_
 
 ### NOT GOING TO DO
 Requests in this list have been rejected.
+
+# Communication
+Don't ignore! Give some answer to the requester.
