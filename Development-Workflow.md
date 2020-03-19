@@ -1,4 +1,4 @@
-The board kanban
+The board kanban [DEVELOPMENT CYCLE](https://github.com/ecureuill/SELIProject/projects/2)
 TO-DO | CODING | CODED | FUNCTIONALITY TEST | FUNCTIONALITY TEST  FAILED | READY TO PR | REVIEW IN PROGRESS | REVIEW APPROVED | PR MERGED | DONE
 -----|------|-----|-----|-----|-----|-----|-----|-----|-----|
 |||||||||
