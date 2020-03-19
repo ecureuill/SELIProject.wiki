@@ -1,3 +1,12 @@
+1 [Triage - Feature Request board](#triage_-_Feature_Request_board)
+1.1 [Workflow](#Workflow)
+1.1.1 [Needs to triage](#NEEDS_TO_TRIAGE)
+1.1.2 [In discussion](#IN_DISCUSSION)
+1.1.3 [In Future](#IN_FUTURE)
+1.1.4 [Up Next](#UP_NEXT)
+1.1.5 [Not going to do](#NOT_GOING_TO_DO)
+***
+
 For a better control and organization every feature request - doesn't matter the source - should be centralized in the same place. 
 
 The Issues Page of this repository will be the system for receiving requests by filling up a **Feature Request**.
