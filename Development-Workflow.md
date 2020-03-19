@@ -1,7 +1,7 @@
 The board kanban
-TO-DO | CODING | CODED | FUNCTIONALITY TEST | READY TO PR | REVIEW IN PROGRESS | REVIEW APPROVED | PR MERGED | DONE | FAILED
+TO-DO | CODING | CODED | FUNCTIONALITY TEST | FUNCTIONALITY TEST  FAILED | READY TO PR | REVIEW IN PROGRESS | REVIEW APPROVED | PR MERGED | DONE
 -----|------|-----|-----|-----|-----|-----|-----|-----|-----|
------|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|||||||||
 
 Bugs, Issues and Features will vbe called "item".
 
