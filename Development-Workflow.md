@@ -1,7 +1,5 @@
 The board kanban [DEVELOPMENT CYCLE](https://github.com/ecureuill/SELIProject/projects/2)
-TO-DO | CODING | CODED | FUNCTIONALITY TEST | FUNCTIONALITY TEST  FAILED | READY TO PR | REVIEW IN PROGRESS | REVIEW APPROVED | PR MERGED | DONE
------|------|-----|-----|-----|-----|-----|-----|-----|-----|
-|||||||||
+
 
 Bugs, Issues and Features will vbe called "item".
 
@@ -16,24 +14,25 @@ Developer should select one item from TO-DO list and move to CODING list to star
 # CODE REVIEW
 Work that is completed, but awaiting review.
 
-## Functionality test
-A tester should select one item from CODED list and move to FUNCTIONALITY TEST list to start work on it. 
-Once the test is finished:
-* If the solution fixes the bugs/issues or meets the feature specification, move the card to READY TO PR list.
-* if **does not**, move the card to FUNCTIONALITY TEST FAILED list
+Use two kanban boards as support: [Functionality Test](https://github.com/ecureuill/SELIProject/projects/6) and [Pull Request Cycle](https://github.com/ecureuill/SELIProject/projects/7)
 
-### Test Failed
-Developer should move the item for CODING list to work on it.
+## Functionality test
+A tester should select one item from CODED list to start work on it. 
+Once the test is finished:
+* If the solution fixes the bugs/issues or meets the feature specification, move the card to SUCCESS and labelled as **test-FTsuccess**.
+* if **does not**, move the card to FAILED list and labelled as **test-FTfailed*
+
+A comment is posted to alert developer about the status. 
 
 ## Pull Request
 When the item pass in functionality test, the developer should open a Pull Request and ask for a revision. 
 
 It's important to reference the item in the pull request, using the "Linked Issues" feature and also references the Development Cycle board. That's way, some process in the board are automated.
 
-- New PR is automatically added to PR - OPENED list waiting for the reviewers
-- While PR is being revised, but doesn't receive the minimum quantity of approvals, it's moved to PR - REVIEW IN PROGRESS
-- If PR receive a "Request changes", it's moved to PR - REVIEW IN PROGRESS   
-If PR receive the minimum approval necessary to be accepted, it's moved to PR - REVIEWER APPROVED list
+- New PR is automatically added to TO-DO list waiting for the reviewers
+- While PR is being revised, but doesn't receive the minimum quantity of approvals, it's moved to REVIEW IN PROGRESS
+- If PR receive a "Request changes", it's moved to REVIEW IN PROGRESS   
+If PR receive the minimum approval necessary to be accepted, it's moved to REVIEWER APPROVED list
 
 ### Reviewer comments and requests 
 
@@ -44,7 +43,8 @@ It's important that the developer watch the PR process to answer the feedback or
 Work that is completely finished and meets the team's definition of done.
 
 After the PR is approved, it should be merged and the item will be close automatically.
-The item will be moved to DONE list and the PR to PR - MERGED
+The item will be moved to 
+MERGED
 
 ##  Bugs and issue resolutions
 When a bug or issue is closed, it must be labelled with a resolution-specific label
