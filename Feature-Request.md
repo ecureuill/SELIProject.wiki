@@ -1,10 +1,10 @@
-1 [Triage - Feature Request board](#triage_-_Feature_Request_board)
-1.1 [Workflow](#Workflow)
-1.1.1 [Needs to triage](#NEEDS_TO_TRIAGE)
-1.1.2 [In discussion](#IN_DISCUSSION)
-1.1.3 [In Future](#IN_FUTURE)
-1.1.4 [Up Next](#UP_NEXT)
-1.1.5 [Not going to do](#NOT_GOING_TO_DO)
+1. [Triage - Feature Request board](#triage_-_Feature_Request_board)
+   1. [Workflow](#Workflow)
+   1. [Needs to triage](#NEEDS_TO_TRIAGE)
+   1. [In discussion](#IN_DISCUSSION)
+   1. [In Future](#IN_FUTURE)
+   1. [Up Next](#UP_NEXT)
+   1. [Not going to do](#NOT_GOING_TO_DO)
 
 2 [Communication](#communication)
 ***
