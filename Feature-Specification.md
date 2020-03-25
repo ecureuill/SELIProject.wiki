@@ -1,6 +1,6 @@
 
 # FEATURE SPECIFICATION
-# Feature specification workflow
+
 [![Video of Feature Specification workflow](https://docs.google.com/drawings/d/e/2PACX-1vSkxPuDCby4U0nfHHXomJ1GTu73Gh6arj_soeUNS4RXg_LWmtSdPRzmz5gZj53pPTR33lAsIraoFSqd/pub?w=637&h=419)](https://drive.google.com/open?id=1hXcUeNO3LLyXiQ5GGjzF9raXDoYo_rFQ)
 
 When a Feature Request is set to UP NEXT list in triage, the Specification Team should start work on it.
