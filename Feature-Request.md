@@ -14,6 +14,8 @@ For a better control and organization every feature request - doesn't matter the
 The Issues Page of this repository will be the system for receiving requests by filling up a **Feature Request**.
 The [Feature Request template](https://github.com/ecureuill/SELIProject/blob/master/.github/ISSUE_TEMPLATE/FEATURE_REQUEST.md) should be updated to encompass information that will better fits the needs of the _Writers team_.
 
+# Feature request workflow
+[![Video of Feature Request workflow](https://docs.google.com/drawings/d/e/2PACX-1vSkxPuDCby4U0nfHHXomJ1GTu73Gh6arj_soeUNS4RXg_LWmtSdPRzmz5gZj53pPTR33lAsIraoFSqd/pub?w=637&h=419)](https://drive.google.com/file/d/1zw86W8GLn81kNzUaW3y7UD82bv16msr2/view?usp=sharing)
 
 # Triage - Feature Request board
 
